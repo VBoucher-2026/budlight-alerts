@@ -10,7 +10,7 @@
  "last_daily": "2026-11-28",
  "last_goalie": "2026-11-24",
  "last_weekly": "2026-11-23",
- "news_last": "2026-11-28T13:43:45.151896-05:00",
+ "news_last": "2026-11-28T19:17:34.217251-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -19,7 +19,8 @@
   "3852-Head coach Paul Maurice said Friday that Marchand (knee) wil",
   "4272674-Gustavsson (hip) could rejoin the Wild on Monday ahead of th",
   "4272674-Gustavsson (hip) could rejoin the Wild next Monday ahead of ",
-  "2591155-Rust (lower body) is skating in a non-contact sweater Friday"
+  "2591155-Rust (lower body) is skating in a non-contact sweater Friday",
+  "4392072-Tippett (lower body) will be a game-time decision against th"
  ],
  "seen_drops": [
   "1791325960449-Aleksander Barkov",
@@ -129,6 +130,10 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "2562629": {
+   "ret": null,
+   "status": "OUT"
+  },
   "2591155": {
    "ret": null,
    "status": "INJURY_RESERVE"
@@ -161,6 +166,10 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "4392072": {
+   "ret": null,
+   "status": "OUT"
+  },
   "4587588": {
    "ret": null,
    "status": "INJURY_RESERVE"
@@ -172,6 +181,10 @@
   "5080153": {
    "ret": null,
    "status": "INJURY_RESERVE"
+  },
+  "5157": {
+   "ret": null,
+   "status": "OUT"
   },
   "5161": {
    "ret": null,
