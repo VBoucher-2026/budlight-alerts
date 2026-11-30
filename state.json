@@ -8,9 +8,9 @@
   "\u2705 Kirill Marchenko is active again: move"
  ],
  "last_daily": "2026-11-30",
- "last_goalie": "2026-11-29",
- "last_weekly": "2026-11-23",
- "news_last": "2026-11-30T02:59:30.294505-05:00",
+ "last_goalie": "2026-11-30",
+ "last_weekly": "2026-11-30",
+ "news_last": "2026-11-30T18:57:56.967359-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -133,10 +133,6 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "2591155": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
   "3042014": {
    "ret": null,
    "status": "OUT"
@@ -165,10 +161,6 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "4587588": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
   "4874721": {
    "ret": null,
    "status": "INJURY_RESERVE"
@@ -176,10 +168,6 @@
   "5161": {
    "ret": null,
    "status": "INJURY_RESERVE"
-  },
-  "5216882": {
-   "ret": null,
-   "status": "OUT"
   },
   "5216907": {
    "ret": null,
@@ -215,7 +203,8 @@
   "3904189": "ACTIVE",
   "3939714": "ACTIVE",
   "3942073": "ACTIVE",
-  "4024950": "DAY_TO_DAY",
+  "3988847": "ACTIVE",
+  "4024950": "INJURY_RESERVE",
   "4233875": "ACTIVE",
   "4233889": "ACTIVE",
   "4268767": "ACTIVE",
