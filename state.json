@@ -10,7 +10,7 @@
  "last_daily": "2026-12-08",
  "last_goalie": "2026-12-04",
  "last_weekly": "2026-12-07",
- "news_last": "2026-12-08T17:15:59.101272-05:00",
+ "news_last": "2026-12-09T02:32:50.080812-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -20,7 +20,8 @@
   "4272674-Gustavsson (hip) could rejoin the Wild on Monday ahead of th",
   "4272674-Gustavsson (hip) could rejoin the Wild next Monday ahead of ",
   "2591155-Rust (lower body) is skating in a non-contact sweater Friday",
-  "4392072-Tippett (lower body) will be a game-time decision against th"
+  "4392072-Tippett (lower body) will be a game-time decision against th",
+  "5048894-McMann (upper body) was activated from injured reserve Tuesd"
  ],
  "seen_drops": [
   "1791325960449-Aleksander Barkov",
@@ -138,17 +139,37 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "3041994": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
   "3042014": {
    "ret": null,
    "status": "OUT"
   },
   "3042037": {
    "ret": null,
-   "status": "OUT"
+   "status": "INJURY_RESERVE"
+  },
+  "3042086": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "3042095": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
   },
   "3114777": {
    "ret": null,
    "status": "INJURY_RESERVE"
+  },
+  "3149633": {
+   "ret": null,
+   "status": "OUT"
+  },
+  "3652598": {
+   "ret": null,
+   "status": "OUT"
   },
   "3735": {
    "ret": null,
@@ -158,7 +179,35 @@
    "ret": null,
    "status": "OUT"
   },
+  "3904188": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
   "3942459": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4031645": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4062251": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4064781": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4233568": {
+   "ret": null,
+   "status": "OUT"
+  },
+  "4233643": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4233720": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
@@ -166,7 +215,15 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "4272192": {
+   "ret": null,
+   "status": "OUT"
+  },
   "4272674": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4565275": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
@@ -174,7 +231,51 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "4588205": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4588331": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4697404": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
   "4874721": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "4874734": {
+   "ret": null,
+   "status": "OUT"
+  },
+  "4874736": {
+   "ret": null,
+   "status": "OUT"
+  },
+  "4996085": {
+   "ret": null,
+   "status": "OUT"
+  },
+  "5048894": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5080155": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5080160": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5080172": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5149204": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
@@ -182,7 +283,15 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "5216877": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
   "5216907": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5342529": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
@@ -190,7 +299,15 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
+  "5517": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
   "5657": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
+  },
+  "5833": {
    "ret": null,
    "status": "INJURY_RESERVE"
   }
