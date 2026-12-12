@@ -8,10 +8,10 @@
   "\u2705 Kirill Marchenko is active again: move",
   "\u2705 Nick Schmaltz is active again: move hi"
  ],
- "last_daily": "2026-12-10",
+ "last_daily": "2026-12-11",
  "last_goalie": "2026-12-04",
  "last_weekly": "2026-12-07",
- "news_last": "2026-12-11T09:54:51.362258-05:00",
+ "news_last": "2026-12-11T23:00:14.962773-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -74,7 +74,8 @@
   "1795637296803-Gavin McKenna",
   "1795662400846-Kiefer Sherwood",
   "1795746140385-Martin Pospisil",
-  "1795977204253-Dmitry Orlov"
+  "1795977204253-Dmitry Orlov",
+  "1797047239165-Adrian Kempe"
  ],
  "seen_roles": [
   "4874730-6",
@@ -151,10 +152,6 @@
   "3042014": {
    "ret": null,
    "status": "OUT"
-  },
-  "3042037": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
   },
   "3042086": {
    "ret": null,
@@ -252,10 +249,6 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "5080172": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
   "5149204": {
    "ret": null,
    "status": "INJURY_RESERVE"
@@ -272,9 +265,9 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "5342529": {
+  "5291941": {
    "ret": null,
-   "status": "INJURY_RESERVE"
+   "status": "OUT"
   },
   "5509": {
    "ret": null,
