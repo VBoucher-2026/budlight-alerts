@@ -9,9 +9,9 @@
   "\u2705 Nick Schmaltz is active again: move hi"
  ],
  "last_daily": "2026-12-20",
- "last_goalie": "2026-12-17",
+ "last_goalie": "2026-12-20",
  "last_weekly": "2026-12-14",
- "news_last": "2026-12-20T14:52:09.635757-05:00",
+ "news_last": "2026-12-20T18:12:22.838575-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -190,10 +190,6 @@
   "4064781": {
    "ret": null,
    "status": "INJURY_RESERVE"
-  },
-  "4233568": {
-   "ret": null,
-   "status": "OUT"
   },
   "4233643": {
    "ret": null,
