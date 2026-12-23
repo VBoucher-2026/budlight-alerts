@@ -8,10 +8,10 @@
   "\u2705 Kirill Marchenko is active again: move",
   "\u2705 Nick Schmaltz is active again: move hi"
  ],
- "last_daily": "2026-12-22",
+ "last_daily": "2026-12-23",
  "last_goalie": "2026-12-22",
  "last_weekly": "2026-12-21",
- "news_last": "2026-12-22T22:10:52.574420-05:00",
+ "news_last": "2026-12-23T12:47:09.834755-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -148,7 +148,8 @@
   "4352750-6",
   "4352750-7",
   "5149186-7",
-  "4697438-8"
+  "4697438-8",
+  "3114802-8"
  ],
  "stash_alerted": [],
  "stash_sunday": "2026-12-20",
@@ -173,19 +174,11 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "3124": {
-   "ret": null,
-   "status": "OUT"
-  },
   "3735": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
   "3904177": {
-   "ret": null,
-   "status": "OUT"
-  },
-  "3904186": {
    "ret": null,
    "status": "OUT"
   },
