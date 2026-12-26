@@ -11,7 +11,7 @@
  "last_daily": "2026-12-26",
  "last_goalie": "2026-12-26",
  "last_weekly": "2026-12-21",
- "news_last": "2026-12-26T11:47:34.558739-05:00",
+ "news_last": "2026-12-26T15:41:25.812032-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -174,10 +174,6 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "3735": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
   "3904177": {
    "ret": null,
    "status": "OUT"
@@ -209,6 +205,10 @@
   "4233889": {
    "ret": null,
    "status": "OUT"
+  },
+  "4392072": {
+   "ret": null,
+   "status": "INJURY_RESERVE"
   },
   "4588205": {
    "ret": null,
@@ -288,7 +288,7 @@
   "3942073": "ACTIVE",
   "3988847": "ACTIVE",
   "4024950": "INJURY_RESERVE",
-  "4233875": "DAY_TO_DAY",
+  "4233875": "OUT",
   "4233889": "ACTIVE",
   "4268767": "ACTIVE",
   "4272674": "ACTIVE",
@@ -299,6 +299,7 @@
   "4565234": "ACTIVE",
   "4587588": "ACTIVE",
   "4587815": "ACTIVE",
+  "4587952": "ACTIVE",
   "4587994": "ACTIVE",
   "4587996": "ACTIVE",
   "4697392": "ACTIVE",
@@ -311,6 +312,7 @@
   "5080171": "ACTIVE",
   "5111": "ACTIVE",
   "5118": "ACTIVE",
+  "5149186": "ACTIVE",
   "5174160": "ACTIVE",
   "5188437": "ACTIVE",
   "5216913": "ACTIVE",
