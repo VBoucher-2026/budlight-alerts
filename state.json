@@ -6,12 +6,13 @@
   "\u2705 Connor Hellebuyck is active again: mov",
   "\ud83c\udfe5 Nick Schmaltz is IR-eligible: move him",
   "\u2705 Kirill Marchenko is active again: move",
-  "\u2705 Nick Schmaltz is active again: move hi"
+  "\u2705 Nick Schmaltz is active again: move hi",
+  "\u2705 Jakob Chychrun is active again: move h"
  ],
- "last_daily": "2026-12-27",
- "last_goalie": "2026-12-27",
- "last_weekly": "2026-12-21",
- "news_last": "2026-12-28T01:04:33.588064-05:00",
+ "last_daily": "2026-12-28",
+ "last_goalie": "2026-12-28",
+ "last_weekly": "2026-12-28",
+ "news_last": "2026-12-28T16:24:48.405112-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -23,7 +24,8 @@
   "2591155-Rust (lower body) is skating in a non-contact sweater Friday",
   "4392072-Tippett (lower body) will be a game-time decision against th",
   "5048894-McMann (upper body) was activated from injured reserve Tuesd",
-  "4233889-Luukkonen (lower body) won't be in the lineup for Tuesday's "
+  "4233889-Luukkonen (lower body) won't be in the lineup for Tuesday's ",
+  "4233889-Luukkonen (lower body) isn't expected to play Monday versus "
  ],
  "seen_drops": [
   "1791325960449-Aleksander Barkov",
@@ -223,10 +225,6 @@
    "ret": null,
    "status": "INJURY_RESERVE"
   },
-  "4588331": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
   "4697404": {
    "ret": null,
    "status": "INJURY_RESERVE"
@@ -252,10 +250,6 @@
    "status": "INJURY_RESERVE"
   },
   "5216877": {
-   "ret": null,
-   "status": "INJURY_RESERVE"
-  },
-  "5216907": {
    "ret": null,
    "status": "INJURY_RESERVE"
   },
@@ -296,7 +290,7 @@
   "3939714": "ACTIVE",
   "3942073": "ACTIVE",
   "3988847": "ACTIVE",
-  "4024950": "INJURY_RESERVE",
+  "4024950": "ACTIVE",
   "4233875": "INJURY_RESERVE",
   "4233889": "ACTIVE",
   "4268767": "ACTIVE",
