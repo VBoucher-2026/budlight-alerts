@@ -9,10 +9,10 @@
   "\u2705 Nick Schmaltz is active again: move hi",
   "\u2705 Jakob Chychrun is active again: move h"
  ],
- "last_daily": "2026-12-28",
+ "last_daily": "2026-12-29",
  "last_goalie": "2026-12-28",
  "last_weekly": "2026-12-28",
- "news_last": "2026-12-28T23:09:22.961921-05:00",
+ "news_last": "2026-12-29T13:38:58.729136-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -83,7 +83,8 @@
   "1797254057273-Nico Daws",
   "1797523183373-Jake Neighbours",
   "1797608355918-Cam Talbot",
-  "1797882935825-Matthew Knies"
+  "1797882935825-Matthew Knies",
+  "1798567451858-Michal Postava"
  ],
  "seen_roles": [
   "4874730-6",
@@ -176,6 +177,10 @@
   "3042095": {
    "ret": null,
    "status": "INJURY_RESERVE"
+  },
+  "3735": {
+   "ret": null,
+   "status": "OUT"
   },
   "3904177": {
    "ret": null,
