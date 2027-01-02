@@ -12,7 +12,7 @@
  "last_daily": "2027-01-01",
  "last_goalie": "2027-01-01",
  "last_weekly": "2026-12-28",
- "news_last": "2027-01-01T13:46:29.426098-05:00",
+ "news_last": "2027-01-01T19:31:07.353047-05:00",
  "news_seen": [
   "3852-Head coach Paul Maurice said Friday that Marchand (leg) is e",
   "3654006-Lyon (upper body) was spotted practicing at Tuesday's option",
@@ -25,7 +25,8 @@
   "4392072-Tippett (lower body) will be a game-time decision against th",
   "5048894-McMann (upper body) was activated from injured reserve Tuesd",
   "4233889-Luukkonen (lower body) won't be in the lineup for Tuesday's ",
-  "4233889-Luukkonen (lower body) isn't expected to play Monday versus "
+  "4233889-Luukkonen (lower body) isn't expected to play Monday versus ",
+  "3124-Malkin won't be in the lineup Friday versus Minnesota becaus"
  ],
  "seen_drops": [
   "1791325960449-Aleksander Barkov",
@@ -177,6 +178,10 @@
   "3042095": {
    "ret": null,
    "status": "INJURY_RESERVE"
+  },
+  "3124": {
+   "ret": null,
+   "status": "OUT"
   },
   "3904177": {
    "ret": null,
